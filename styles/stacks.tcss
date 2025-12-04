@@ -1,0 +1,298 @@
+/* ========================================
+   ESTILOS PARA STACKS SCREEN
+   ======================================== */
+/* ===== CABECERA ===== */
+StacksScreen .main-title {
+    text-style: bold;
+    text-align: center;
+    content-align: center middle;
+    width: 100%;
+    height: 3;
+    color: $primary;
+    background: $primary 10%;
+    border: solid $primary;
+    margin: 1 0;
+}
+
+/* ===== CONTENEDOR DE STACKS CON SCROLL ===== */
+.stacks-container {
+    width: 100%;
+    min-height: 18;
+    border: solid $primary;
+    margin: 0 1 1 1;
+    padding: 1;
+}
+
+/* ===== GRID DE STACKS ===== */
+.stacks-grid {
+    width: 100%;
+    height: auto;
+    min-height: 15;
+    grid-size: 4;
+    grid-gutter: 1 1;
+}
+
+/* ===== TARJETAS DE STACK ===== */
+.stack-card-button {
+    width: 100%;
+    height: 14;
+    background: $primary 15%;
+    border: tall $primary;
+    padding: 0;
+    layout: vertical;
+    align: center top;
+}
+
+.stack-card-button:hover {
+    border: tall $warning;
+}
+
+.stack-card-button:focus-within {
+    border: tall $warning;
+    background: $warning 30%;
+}
+
+/* ===== HEADER DE LA TARJETA (con botón de editar) ===== */
+.stack-header {
+    width: 100%;
+    height: 2;
+    align: right top;
+    padding: 0 1;
+}
+
+/* ===== BOTÃ“N DE EDITAR EN ESQUINA SUPERIOR DERECHA ===== */
+.stack-edit-button {
+    width: 3;
+    height: 1;
+    min-width: 3;
+    background: transparent;
+    text-align: center;
+    border: none;
+    padding: 0;
+	margin-right: 1;
+}
+
+.stack-edit-button:hover {
+    background: $warning 50%;
+    color: $text;
+    text-style: bold;
+	border: none;
+	margin-right: 1;
+}
+
+.stack-edit-button:focus {
+    background: $warning;
+    color: $text;
+	border: none;
+	margin-right: 1;
+}
+
+/* ===== CONTENIDO CLICKEABLE DE LA TARJETA ===== */
+.stack-content-clickeable {
+    width: 100%;
+    height: auto;
+    layout: vertical;
+    align: center top;
+    padding: 0 1;
+}
+
+ClickableContent {
+    width: 100%;
+    height: auto;
+    layout: vertical;
+    align: center top;
+    padding: 0 1;
+}
+
+/* ===== CONTENIDO DEL STACK ===== */
+.stack-icon {
+    width: 100%;
+    height: 2;
+    text-align: center;
+    content-align: center middle;
+    text-style: bold;
+}
+
+.stack-name {
+    width: 100%;
+    height: 2;
+    text-align: center;
+    content-align: center middle;
+    color: $accent;
+    text-style: bold;
+}
+
+.stack-description {
+    width: 100%;
+    height: 3;
+    text-align: center;
+    content-align: center middle;
+    color: $text-muted;
+}
+
+.stack-services {
+    width: 100%;
+    height: 2;
+    text-align: center;
+    content-align: center middle;
+    color: $text;
+    text-style: italic;
+}
+
+/* ===== PANEL DE CONTROL ===== */
+.control-panel {
+    height: auto;
+    background: $primary 10%;
+    border: tall $primary;
+    padding: 1;
+    margin: 0 1 1 1;
+}
+
+.control-title {
+    width: 100%;
+    text-align: center;
+    content-align: center middle;
+    color: $accent;
+    text-style: bold;
+    margin-bottom: 1;
+}
+
+.control-panel .button-row {
+    height: auto;
+    align: center middle;
+    margin: 0 0 1 0;
+}
+
+.control-panel Button {
+    margin: 0 1;
+    min-width: 14;
+    height: 3;
+}
+
+.button-row {
+    height: auto;
+    align: center middle;
+}
+
+/* ===== SECCIÓN DE STACKS DESPLEGADOS ===== */
+.deployed-section {
+    height: 14;
+    background: $primary 10%;
+    padding: 1;
+    margin: 0 1 1 1;
+    border: solid $primary;
+}
+
+/* ===== BOTÓN VOLVER CENTRADO ===== */
+Center {
+    width: 100%;
+    height: auto;
+    padding: 0 0;
+}
+
+.btn-back {
+    width: 26;
+    height: 3;
+	margin-bottom: 1;
+}
+
+/* ========================================
+   MODAL DE LOGS
+   ======================================== */
+
+LogsModal {
+    align: center middle;
+}
+
+#logs-modal-container {
+    width: 90%;
+    height: 85%;
+    background: $surface;
+    border: thick $primary;
+    padding: 1;
+}
+
+#logs-modal-title {
+    width: 100%;
+    height: 3;
+    text-align: center;
+    content-align: center middle;
+    background: $primary 20%;
+    color: $accent;
+    text-style: bold;
+    border: solid $primary;
+}
+
+#logs-scroll {
+    width: 100%;
+    height: 1fr;
+    border: solid $primary;
+    margin: 1 0;
+}
+
+#logs-content {
+    width: 100%;
+    height: auto;
+    background: $surface-darken-1;
+}
+
+#logs-modal-buttons {
+    height: 3;
+    width: 100%;
+    align: center middle;
+}
+
+#logs-modal-buttons Button {
+    margin: 0 1;
+    min-width: 16;
+}
+
+/* ========================================
+   MODAL DE EDITOR JSON
+   ======================================== */
+
+JsonEditorModal {
+    align: center middle;
+}
+
+#json-editor-container {
+    width: 95%;
+    height: 90%;
+    background: $surface;
+    border: thick $primary;
+    padding: 1;
+    layout: vertical;
+}
+
+#json-editor-title {
+    width: 100%;
+    height: 3;
+    text-align: center;
+    content-align: center middle;
+    background: $primary 20%;
+    color: $accent;
+    text-style: bold;
+    border: solid $primary;
+    margin-bottom: 2;
+}
+
+#json-editor-textarea {
+    width: 100%;
+    height: 1fr;
+    border: solid $primary;
+    margin-bottom: 2;
+    overflow-y: scroll;
+    overflow-x: auto;
+}
+
+#json-editor-buttons {
+    height: 3;
+    width: 100%;
+    align: center middle;
+    content-align: center middle;
+}
+
+#json-editor-buttons Button {
+    margin: 0 1;
+    min-width: 16;
+}

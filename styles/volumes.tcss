@@ -1,0 +1,397 @@
+/* ========================================
+   Docker Manager Pro - Estilos de Volúmenes
+   ======================================== */
+
+/* ========== CONTENEDOR PRINCIPAL ========== */
+.screen-container {
+    width: 100%;
+    height: 100%;
+    grid-size: 1;
+    grid-rows: auto 1fr auto auto;
+    padding: 1;
+}
+
+/* ========== LAYOUT PRINCIPAL ========== */
+.volumes-layout {
+    width: 100%;
+    height: 100%;
+    margin-bottom: 1;
+}
+
+.volumes-list-panel {
+    width: 55%;
+    height: 100%;
+    padding: 0 1 0 0;
+	overflow-y: auto;
+	overflow-x: hidden;
+}
+
+.volume-details-panel {
+    width: 45%;
+    height: 100%;
+    padding: 0 0 0 1;
+	overflow-y: auto;
+	overflow-x: hidden;
+}
+
+/* ========== CONTENEDOR DE ESTADÍSTICAS ========== */
+.stats-container {
+    width: 100%;
+    height: auto;
+    min-height: 3;
+    background: $panel;
+    border: solid $primary;
+    padding: 1;
+    margin-bottom: 1;
+ }
+
+.stats-row {
+    width: 100%;
+    height: 100%;
+    align: left middle;
+}
+
+.stat-item:last-child {
+    border-right: none;
+}
+
+.stats-grid {
+    grid-size: 4;
+    grid-columns: 1fr 1fr 1fr 1fr;
+    grid-rows: 1;
+    height: 3;
+    align: center middle;
+    background: $panel;
+    border: solid $primary;
+}
+
+.stat-item {
+    content-align: center middle;
+    text-align: center;
+    color: $text;
+    text-style: bold;
+}
+
+/* ========== BARRA DE ACCIONES ========== */
+.action-bar {
+    width: 100%;
+    height: 3;
+    min-height: 3;
+    align: center middle;
+	overflow-x: auto;
+	margin-top: 1;
+}
+
+.action-bar Button {
+    margin: 0 1;
+}
+
+/* ========== PANELES DE LA DERECHA ========== */
+.panel {
+    width: 100%;
+    background: $surface;
+    border: solid $primary;
+    padding: 1;
+    margin-bottom: 1;
+}
+
+.panel-title {
+    width: 100%;
+    height: auto;
+    min-height: 1;
+    text-align: center;
+    color: $accent;
+    text-style: bold;
+    margin-bottom: 1;
+    padding: 0 1;
+    border-bottom: solid $primary;
+    background: $surface;
+    content-align: center middle;
+}
+
+/* Panel de información - altura flexible */
+.panel-info {
+    height: auto;
+    min-height: 8;
+    max-height: 16;
+}
+
+/* Panel de creación - altura flexible aumentada para opciones del driver */
+.panel-create {
+    height: auto;
+    min-height: 20;
+	grid-size: 1;
+    grid-rows: auto;
+}
+
+/* Panel de acciones rápidas - altura fija */
+.panel-actions {
+    min-height: 18fr;
+}
+
+.info-text {
+    width: 100%;
+    color: $text;
+    padding: 1;
+}
+
+/* ========== FORMULARIO DE CREACIÓN ========== */
+.form-container {
+    width: 100%;
+	height: auto;
+	max-height: 15;
+    padding: 1;
+	overflow-y: auto;
+	overflow-x: hidden;
+}
+
+.form-row {
+    width: 100%;
+    height: 3;
+    margin-bottom: 1;
+    align: left middle;
+}
+
+.field-label {
+    width: 35%;
+    color: $text;
+    text-style: bold;
+    padding-right: 1;
+}
+
+.config-input {
+    width: 65%;
+    height: 3;
+    background: $panel;
+    border: solid $primary;
+    padding: 0 1;
+}
+
+.config-input:focus {
+    border: solid $accent;
+    background: $boost;
+}
+
+.config-select {
+    width: 65%;
+    height: 4;
+    background: $panel;
+}
+
+/* ========== OPCIONES DEL DRIVER ========== */
+.driver-options {
+    width: 100%;
+    padding: 1;
+    margin-top: 1;
+    margin-bottom: 1;
+    border-top: dashed $primary-darken-1;
+    height: auto;
+    min-height: 10;
+}
+
+.driver-specific-options {
+    width: 100%;
+    padding: 0;
+    height: auto;
+    min-height: 8;
+}
+
+.section-label {
+    width: 100%;
+    color: $accent;
+    text-style: bold;
+    margin-bottom: 1;
+}
+
+/* ========== ACCIONES RÁPIDAS ========== */
+.quick-actions {
+    width: 100%;
+    padding: 1;
+}
+
+.quick-actions .button-group {
+    margin-bottom: 1;
+}
+
+.quick-actions-grid {
+    width: 100%;
+    grid-size: 2;
+    grid-rows: auto auto;
+	grid-gutter: 1 2;
+	align: center middle;
+	padding: 1;
+}
+
+.quick-actions-btn {
+    width: 100%;
+	align: center middle;
+	margin: 0;
+}
+
+/* ========== GRUPOS DE BOTONES ========== */
+.button-group {
+    width: 100%;
+    height: auto;
+    align: center middle;
+    margin-top: 1;
+}
+
+.button-group Button {
+    margin: 0 1;
+}
+
+/* ========== BARRA DE ESTADO ========== */
+.status-bar {
+    width: 100%;
+    background: $panel;
+    border: solid $primary;
+}
+
+.status-message {
+    width: 100%;
+    height: 1;
+    text-align: center;
+    align: center middle;
+    color: $text;
+}
+
+.status-success {
+    color: $success;
+}
+
+.status-error {
+    color: $error;
+}
+
+/* ========== BARRA INFERIOR ========== */
+.footer-bar {
+    width: 100%;
+    min-height: 6;
+    align: center middle;
+	margin: 1 0;
+}
+
+/* ========== TABLA DE VOLÚMENES - PERSONALIZACIÓN ========== */
+.volumes-table {
+    background: $surface;
+    color: $text;
+}
+
+.volumes-table > .datatable--header {
+    background: $primary;
+    color: $text;
+    text-style: bold;
+}
+
+.volumes-table > .datatable--cursor {
+    background: $accent;
+    color: $background;
+}
+
+.volumes-table:focus > .datatable--cursor {
+    background: $accent;
+    color: $background;
+}
+
+.volumes-table > .datatable--header-hover {
+    background: $primary-lighten-1;
+}
+
+/* ========== INPUT VALIDATION ========== */
+Input.-invalid {
+    border: thick $error;
+}
+
+Input.-valid {
+    border: solid $success;
+}
+
+/* ========== ANIMACIONES ========== */
+.btn-refresh:hover {
+    background: $primary-lighten-1;
+}
+
+.btn-primary:hover {
+    background: $accent-lighten-1;
+}
+
+.btn-success:hover {
+    background: $success-lighten-1;
+}
+
+.btn-danger:hover {
+    background: $error-lighten-1;
+}
+
+.btn-warning:hover {
+    background: $warning-lighten-1;
+}
+
+.btn-secondary:hover {
+    background: $boost;
+}
+
+/* ========== UTILIDADES ========== */
+.hidden {
+    display: none;
+}
+
+.text-bold {
+    text-style: bold;
+}
+
+.text-muted {
+    color: $text-muted;
+}
+
+.text-center {
+    text-align: center;
+}
+
+.text-left {
+    text-align: left;
+}
+
+.text-right {
+    text-align: right;
+}
+
+/* ========== COLORES DE ESTADO DE VOLUMEN ========== */
+.volume-status-mounted {
+    color: $success;
+}
+
+.volume-status-unmounted {
+    color: $text-muted;
+}
+
+.volume-status-error {
+    color: $error;
+}
+
+/* ========== BADGES ========== */
+.badge {
+    padding: 0 1;
+    margin: 0 1;
+    border: solid;
+}
+
+.badge-local {
+    background: $primary;
+    border-title-color: $primary-lighten-1;
+}
+
+.badge-nfs {
+    background: $accent;
+    border-title-color: $accent-lighten-1;
+}
+
+.badge-external {
+    background: $warning;
+    border-title-color: $warning-lighten-1;
+    color: $background;
+}
+
+.sep {
+	margin: 1 0 0 0;
+}

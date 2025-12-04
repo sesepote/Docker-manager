@@ -1,0 +1,17 @@
+{
+    "name": "PostgreSQL + Redis",
+    "description": "PostgreSQL 15 + Redis 7 + pgAdmin 4",
+    "services": [
+        "PostgreSQL 15",
+        "Redis 7",
+        "pgAdmin 4"
+    ],
+    "icon": "🐘",
+    "ports": [
+        "5432:5432",
+        "6379:6379",
+        "5050:80"
+    ],
+    "database": true,
+    "cache": true
+}

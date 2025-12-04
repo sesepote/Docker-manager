@@ -1,0 +1,428 @@
+/* ============================================================================
+   DOCKERFILE BUILDER
+   ============================================================================ */
+
+.builder-container {
+    width: 100%;
+    height: 100%;
+    background: $surface;
+    padding: 0;
+}
+
+/* ============================================================================
+   LAYOUT DE DOS COLUMNAS
+   ============================================================================ */
+.builder-layout {
+    width: 100%;
+    height: 1fr;
+    layout: horizontal;
+}
+
+/* ============================================================================
+   PANEL IZQUIERDO - CONFIGURACIÓN COMPLETA
+   ============================================================================ */
+.config-panel {
+    width: 45%;
+    height: 100%;
+    background: $panel;
+    border: solid $primary;
+    padding: 1;
+    margin: 0 1 0 1;
+}
+
+.config-section {
+    width: 100%;
+    height: auto;
+    margin-bottom: 1;
+}
+
+.config-section.section-security {
+    border: solid $warning;
+    padding: 1;
+}
+
+/* ============================================================================
+   PANEL DERECHO - PREVIEW
+   ============================================================================ */
+.preview-panel {
+    width: 55%;
+    height: 100%;
+}
+
+.preview-container {
+    width: 100%;
+    min-height: 40%;
+    background: $panel;
+    border: solid $primary;
+    padding: 0;
+	margin: 0 1 1 0;
+}
+
+/* Editor de Dockerfile */
+#dockerfile-preview {
+    width: 100%;
+    height: 100%;
+    background: #1e1e1e;
+    color: #d4d4d4;
+}
+
+/* ============================================================================
+   SECCIÓN DE LABELS Y CAMPOS
+   ============================================================================ */
+.section-title {
+    width: 100%;
+    height: auto;
+    color: $accent;
+    text-style: bold;
+    margin-top: 1;
+    margin-bottom: 1;
+    padding: 0 0 0 1;
+    border-left: thick $accent;
+}
+
+.field-label {
+    width: 100%;
+    height: auto;
+    color: $text;
+    text-style: bold;
+    margin-top: 1;
+    margin-bottom: 0;
+}
+
+.field-label-inline {
+    width: auto;
+    height: auto;
+    color: $text;
+    text-style: bold;
+    margin: 0 1 0 0;
+}
+
+.info-label {
+    width: 100%;
+    height: auto;
+    color: $text-muted;
+    margin-bottom: 1;
+    text-style: italic;
+}
+
+/* ============================================================================
+   CAMPOS DE FORMULARIO
+   ============================================================================ */
+
+/* Inputs generales */
+.config-panel Input {
+    width: 100%;
+    margin-bottom: 1;
+}
+
+/* Selects */
+.config-panel Select {
+    width: 100%;
+    margin-bottom: 1;
+}
+
+/* TextArea */
+.config-textarea {
+    width: 100%;
+    height: 6;
+    margin-bottom: 1;
+    background: $surface;
+    border: solid $primary;
+}
+
+/* Inputs pequeños (healthcheck) */
+.input-small {
+    width: 8;
+    height: 3;
+    margin: 0 1;
+}
+
+/* ============================================================================
+   HEALTHCHECK OPTIONS
+   ============================================================================ */
+.healthcheck-options {
+    width: 100%;
+    height: auto;
+    layout: horizontal;
+    align: left middle;
+    margin-top: 1;
+    margin-bottom: 1;
+}
+
+.healthcheck-options Input {
+    width: 8;
+    margin: 0 1 0 0;
+}
+
+.healthcheck-options Label {
+    margin: 0 1 0 1;
+}
+
+/* ============================================================================
+   SWITCH CONTAINER
+   ============================================================================ */
+.switch-container {
+    width: 100%;
+    height: auto;
+    align: left middle;
+    margin-bottom: 1;
+    margin-top: 1;
+}
+
+Switch {
+    margin-left: 1;
+}
+
+/* ============================================================================
+   COLLAPSIBLE (Opciones Avanzadas)
+   ============================================================================ */
+Collapsible {
+    width: 100%;
+    margin-bottom: 1;
+    border: solid $primary;
+    background: $panel;
+}
+
+Collapsible > Contents {
+    padding: 1;
+}
+
+Collapsible:focus {
+    border: solid $accent;
+}
+
+/* ============================================================================
+   BOTONES COMPACTOS
+   ============================================================================ */
+.action-buttons-compact {
+    width: 100%;
+    height: auto;
+    layout: horizontal;
+    margin-top: 1;
+    margin-bottom: 1;
+}
+
+.btn-small {
+    width: 1fr;
+    height: 3;
+    min-width: 8;
+    margin: 0 1 0 0;
+}
+
+.btn-small:last-child {
+    margin-right: 0;
+}
+
+/* ============================================================================
+   ESTADÍSTICAS
+   ============================================================================ */
+.stats-container {
+    width: 100%;
+    height: 3;
+    background: $panel;
+    border: solid $primary;
+    padding: 0 1;
+    align: center middle;
+	margin: 0 1 1 0;
+    layout: horizontal;
+}
+
+.stats-container Label {
+    width: 1fr;
+    text-align: center;
+    color: $accent;
+    text-style: bold;
+}
+
+/* ============================================================================
+   GRUPOS DE BOTONES
+   ============================================================================ */
+.button-group {
+    width: 100%;
+    height: auto;
+    align: center middle;
+    margin-bottom: 1;
+    layout: horizontal;
+}
+
+.button-group Button {
+    margin: 0 1;
+}
+
+/* ============================================================================
+   MODAL DE VALIDACIÓN
+   ============================================================================ */
+.modal-container {
+    width: 70;
+    height: auto;
+    max-height: 80%;
+    background: $panel;
+    border: heavy $primary;
+    padding: 2;
+    align: center top;
+	overflow: auto;
+}
+
+.modal-title {
+    width: 100%;
+    height: auto;
+    text-align: center;
+    color: $accent;
+    text-style: bold;
+    margin-bottom: 2;
+    padding-bottom: 1;
+    border-bottom: solid $primary;
+}
+
+.modal-content {
+    width: 100%;
+    height: auto;
+    max-height: 50;
+    margin-bottom: 2;
+    padding: 1;
+}
+
+.modal-buttons {
+    width: 100%;
+    height: auto;
+    align: center middle;
+}
+
+.modal-buttons Button {
+    margin: 0 1;
+}
+
+/* ============================================================================
+   ESTILOS DE VALIDACIÓN
+   ============================================================================ */
+.validation-summary {
+    width: 100%;
+    height: auto;
+    text-align: center;
+    color: $text;
+    text-style: bold;
+    margin-bottom: 1;
+    padding: 1;
+    background: $surface;
+    border: solid $primary;
+}
+
+.validation-success {
+    width: 100%;
+    height: auto;
+    color: $success;
+    margin-bottom: 1;
+    padding: 1 0;
+}
+
+.validation-warning {
+    width: 100%;
+    height: auto;
+    color: $warning;
+    margin-bottom: 1;
+    padding: 1 0;
+}
+
+.validation-error {
+    width: 100%;
+    height: auto;
+    color: $error;
+    margin-bottom: 1;
+    padding: 1 0;
+}
+
+.validation-pass {
+    width: 100%;
+    height: auto;
+    color: $success;
+    margin: 1 0;
+    padding: 1;
+    background: $success-darken-2;
+    border-left: thick $success;
+}
+
+.separator {
+    width: 100%;
+    height: 1;
+    border-bottom: solid $primary;
+    margin: 1 0;
+}
+
+/* ============================================================================
+   GENERADOR DE ARCHIVOS - FILE CHECK ROW
+   ============================================================================ */
+.file-check-row {
+    width: 100%;
+    height: auto;
+    layout: horizontal;
+    align: left middle;
+    margin-bottom: 1;
+    padding: 1;
+    background: $surface;
+    border: solid $primary-darken-1;
+}
+
+.file-check-row:hover {
+    background: $boost;
+    border: solid $accent;
+}
+
+.file-label {
+    width: 1fr;
+    height: auto;
+    color: $text;
+    padding-left: 1;
+}
+
+/* ============================================================================
+   DIRECTORY TREE CONTAINER
+   ============================================================================ */
+.directory-tree-container {
+    width: 100%;
+    height: 20;
+    background: $surface;
+    border: solid $primary;
+    padding: 1;
+    margin-top: 1;
+}
+
+DirectoryTree {
+    width: 100%;
+    height: 100%;
+    background: $surface;
+    border: none;
+}
+
+/* ============================================================================
+   ALERTAS
+   ============================================================================ */
+.alert-warning {
+    width: 100%;
+    height: auto;
+    color: $warning;
+    text-style: bold;
+    padding: 1;
+    background: $warning-darken-2;
+    border: solid $warning;
+    margin-bottom: 1;
+}
+
+.alert-success {
+    width: 100%;
+    height: auto;
+    color: $success;
+    padding: 1;
+    background: $success-darken-2;
+    border: solid $success;
+    margin-bottom: 1;
+}
+
+.alert-error {
+    width: 100%;
+    height: auto;
+    color: $error;
+    padding: 1;
+    background: $error-darken-2;
+    border: solid $error;
+    margin-bottom: 1;
+}

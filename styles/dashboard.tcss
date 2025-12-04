@@ -1,0 +1,328 @@
+/* ========================================
+   DASHBOARD
+   ======================================== */
+
+/* ========== STATUS BAR ========== */
+.status-bar {
+    width: 100%;
+    height: 3;
+    background: $panel;
+    border: solid $primary;
+    padding: 0 2;
+    margin-bottom: 1;
+}
+
+.status-bar Label {
+    width: 50%;
+    content-align: center middle;
+}
+
+.status-active {
+    text-align: left;
+    color: $success;
+    text-style: bold;
+}
+
+.status-time {
+    text-align: right;
+    color: $accent;
+    text-style: bold;
+}
+
+/* ========== TOP SECTION - 3 TARJETAS HORIZONTALES ========== */
+.top-section {
+    width: 100%;
+    height: 9;
+    margin-bottom: 1;
+}
+
+.info-card {
+    background: $panel;
+    border: solid $primary;
+    padding: 1;
+    height: 100%;
+}
+
+.docker-card {
+    width: 25%;
+}
+
+.stats-card {
+    width: 50%;
+}
+
+.resources-card {
+    width: 25%;
+}
+
+.card-title {
+    color: $accent;
+    text-style: bold;
+    height: 1;
+}
+
+.info-line {
+    color: $text;
+    height: 1;
+}
+
+.stats-grid {
+    width: 100%;
+    height: 4;
+}
+
+.stat-mini {
+    width: 25%;
+    height: 100%;
+    background: $surface;
+    border: solid $primary-darken-1;
+    padding: 0;
+    align: center middle;
+}
+
+.stat-mini:hover {
+    border: solid $accent;
+}
+
+.stat-mini.stat-total { border: solid $primary; }
+.stat-mini.stat-running { border: solid $success; }
+.stat-mini.stat-stopped { border: solid $error; }
+.stat-mini.stat-paused { border: solid $warning; }
+
+.stat-value {
+    text-align: center;
+    color: $text;
+    text-style: bold;
+    height: 1;
+}
+
+.stat-name {
+    text-align: center;
+    color: $text-muted;
+    height: 1;
+}
+
+/* ========== MIDDLE SECTION - MEDIDORES Y GRÁFICAS ========== */
+.middle-section {
+    width: 100%;
+    height: auto;
+}
+
+.left-column {
+    width: 35%;
+    height: 100%;
+}
+
+.right-column {
+    width: 100%;
+    height: auto;
+    background: $panel;
+    border: solid $primary;
+}
+
+.meters-container {
+    width: 40%;
+    height: 17;
+    background: $panel;
+    border: solid $primary;
+    padding: 1;
+    margin-bottom: 1;
+}
+
+.dash-section-title {
+    color: $accent;
+    text-style: bold;
+    height: 1;
+    margin-bottom: 1;
+}
+
+ResourceMeter {
+    width: 100%;
+    height: 5;
+    background: $surface;
+    border: solid $primary-darken-1;
+    padding: 0;
+    margin-bottom: 1;
+    align: center middle;
+}
+
+ResourceMeter:last-child {
+    margin-bottom: 0;
+}
+
+.meter-label {
+    text-align: center;
+    color: $text;
+    text-style: bold;
+    height: 1;
+}
+
+.meter-absolute-value {
+    text-align: center;
+    color: $accent;
+    text-style: bold;
+    height: 2;
+}
+
+.meter-percent-value {
+    text-align: center;
+    text-style: bold;
+    height: 1;
+}
+
+.meter-normal { color: $success; }
+.meter-warning { color: $warning; }
+.meter-critical { color: $error; }
+
+/* Contenedor de alertas */
+.alerts-container {
+    width: 100%;
+    height: 15;
+    background: $panel;
+    border: solid $primary;
+    padding: 1;
+}
+
+.alerts-scroll {
+    width: 100%;
+    height: 9;
+    background: $surface;
+    border: solid $primary-darken-1;
+    overflow-y: auto;
+}
+
+.alert-success { color: #000000; text-style: bold; }
+.alert-warning { color: #000000; text-style: bold; }
+.alert-error { color: #000000; text-style: bold; }
+
+/* Gráficas */
+MetricGraph {
+    width: 100%;
+    height: 12;
+    background: $surface;
+    border: solid $primary-darken-1;
+    padding: 1;
+    margin-bottom: 1;
+}
+
+MetricGraph:last-child {
+    margin-bottom: 0;
+}
+
+/* ========== BOTTOM SECTION - CONTENEDORES Y ACTIVIDAD ========== */
+.bottom-section {
+    width: 100%;
+    height: 32;
+    margin: 1 0;
+}
+
+.containers-section {
+    width: 50%;
+    height: 100%;
+    background: $panel;
+    border: solid $primary;
+    padding: 1;
+}
+
+.containers-scroll {
+    width: 100%;
+    height: 26;
+    background: $surface;
+    border: solid $primary-darken-1;
+    padding: 1;
+    overflow-y: auto;
+}
+
+.container-card {
+    width: 100%;
+    background: $panel;
+    border: solid $primary-darken-1;
+    padding: 1;
+    margin-bottom: 1;
+}
+
+.container-card:last-child {
+    margin-bottom: 0;
+}
+
+.container-card:hover {
+    border: solid $accent;
+    background: $boost;
+}
+
+.container-id-label {
+    color: $text-muted;
+    height: 1;
+}
+
+.container-name-label {
+    color: $text;
+    text-style: bold;
+    height: 1;
+    margin-bottom: 1;
+}
+
+.metric-row-compact {
+    width: 100%;
+    height: 1;
+}
+
+.metric-mini {
+    width: 50%;
+    color: $text;
+    text-style: bold;
+}
+
+.empty-message {
+    text-align: center;
+    color: $text-muted;
+    padding: 4 2;
+}
+
+.activity-section {
+    width: 50%;
+    height: 100%;
+}
+
+.logs-container {
+    width: 100%;
+    height: 17;
+    background: $panel;
+    border: solid $primary;
+}
+
+LogViewer {
+    width: 100%;
+    height: 13;
+    background: #1e1e1e;
+    color: #d4d4d4;
+    border: solid $primary-darken-1;
+    overflow-y: auto;
+	padding-top: 1;
+}
+
+.top-container {
+    width: 60%;
+    height: 17;
+    background: $panel;
+    border: solid $primary;
+    padding: 1;
+	overflow: auto;
+}
+
+.top-table {
+    width: 100%;
+    height: 12;
+}
+
+/* ========== CONTROLES ========== */
+.dashboard-controls {
+    width: 100%;
+    height: 3;
+    align: center middle;
+	margin-bottom: 1;
+}
+
+.dashboard-controls Button {
+    margin: 0 1;
+}

@@ -1,0 +1,57 @@
+/* ========================================
+   Estilos para Pantalla de Contenedores
+   ======================================== */
+
+/* ========== BOTON VOLVER ========== */
+.con-back {
+    width: auto;
+    min-height: 3;
+    align: center bottom;
+    margin-bottom: 1;
+}
+
+/* ========== ESTADOS DE CONTENEDORES ========== */
+.container-running {
+    color: $success;
+    text-style: bold;
+}
+
+.container-stopped {
+    color: $error;
+    text-style: bold;
+}
+
+.container-paused {
+    color: $warning;
+    text-style: bold;
+}
+
+/* ========== TARJETA DE CONTENEDOR ========== */
+.container-card {
+    width: 100%;
+    height: auto;
+    background: $panel;
+    border: solid $primary;
+    padding: 1;
+    margin-bottom: 1;
+}
+
+.container-card-title {
+    width: 100%;
+    height: auto;
+    color: $accent;
+    text-style: bold;
+    margin-bottom: 1;
+}
+
+.container-stats {
+    width: 100%;
+    height: auto;
+    margin-top: 1;
+}
+
+.stat-mini {
+    width: 50%;
+    height: auto;
+    color: $text;
+}

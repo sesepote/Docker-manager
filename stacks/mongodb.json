@@ -1,0 +1,17 @@
+{
+    "name": "MongoDB Stack",
+    "description": "MongoDB 7 + Mongo Express + Redis",
+    "services": [
+        "MongoDB 7",
+        "Mongo Express",
+        "Redis 7"
+    ],
+    "icon": "🍃",
+    "ports": [
+        "27017:27017",
+        "8081:8081",
+        "6379:6379"
+    ],
+    "database": true,
+    "nosql": true
+}

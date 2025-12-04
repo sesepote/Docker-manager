@@ -1,0 +1,16 @@
+{
+    "name": "Gitea",
+    "description": "Stack importado desde gitea.yml",
+    "services": [
+        "gitea",
+        "gitea_db",
+        "gitea_net",
+        "gitea_data"
+    ],
+    "icon": "📦",
+    "ports": [
+        "3000:3000",
+        "2222:22"
+    ],
+    "database": false
+}

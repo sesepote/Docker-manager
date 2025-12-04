@@ -1,0 +1,433 @@
+/* ========================================
+   Estilos para Gestión de Redes Docker
+   Diseño modular y responsivo
+   ======================================== */
+
+/* ========== PANEL DE MÉTRICAS GLOBALES ========== */
+.metrics-panel {
+    width: 100%;
+    height: auto;
+    background: $panel;
+    border: solid $primary;
+    padding: 1;
+    margin-bottom: 1;
+}
+
+.metrics-row {
+    width: 100%;
+    height: auto;
+    layout: horizontal;
+    margin-bottom: 1;
+}
+
+.metric-item {
+    width: 1fr;
+    height: 3;
+    text-align: center;
+    content-align: center middle;
+    background: $surface;
+    border: solid $primary-darken-1;
+    color: $text;
+    text-style: bold;
+    margin: 0 1;
+}
+
+/* ========== PANEL PRINCIPAL ========== */
+.main-panel {
+    width: 100%;
+    height: 1fr;
+    layout: horizontal;
+    margin-bottom: 1;
+}
+
+.screen-container {
+	overflow: auto;
+}
+
+/* ========== SECCIÓN LISTA DE REDES ========== */
+.networks-list-section {
+    width: 45%;
+    height: 100%;
+    padding: 0 1 0 0;
+}
+
+.search-bar {
+    width: 100%;
+    height: auto;
+    layout: horizontal;
+    margin-bottom: 1;
+}
+
+.search-input {
+    width: 1fr;
+    height: 3;
+    background: $panel;
+    border: solid $primary;
+    margin-right: 1;
+}
+
+.networks-list {
+    width: 100%;
+    height: 1fr;
+    background: $panel;
+    border: solid $primary;
+    padding: 1;
+    margin-bottom: 1;
+}
+
+/* ========== NETWORK CARDS ========== */
+.network-card {
+    width: 100%;
+    height: 5;
+    background: $surface;
+    border: solid $primary-darken-1;
+    padding: 1;
+    margin-bottom: 1;
+    color: $text;
+}
+
+.network-card:hover {
+    background: $boost;
+    border: solid $accent;
+}
+
+.network-card.selected {
+    background: $primary-darken-1;
+    border: solid $accent;
+    color: $text;
+}
+
+.list-actions {
+    width: 100%;
+    height: auto;
+    layout: horizontal;
+}
+
+.list-actions > Button {
+    width: 1fr;
+    margin: 0 1 0 0;
+}
+
+/* ========== SECCIÓN DETALLES ========== */
+.network-details-section {
+    width: 55%;
+    height: 100%;
+    padding: 0 0 0 1;
+}
+
+.details-content {
+    width: 100%;
+    height: 1fr;
+    background: $panel;
+    border: solid $primary;
+    padding: 1;
+    margin-bottom: 1;
+}
+
+.details-text {
+    width: 100%;
+    color: $text;
+    padding: 1;
+}
+
+.container-item {
+    width: 100%;
+    color: $text;
+    padding: 1 0;
+    margin: 1 0;
+}
+
+.detail-actions {
+    width: 100%;
+    height: auto;
+    layout: horizontal;
+}
+
+.detail-actions > Button {
+    width: 1fr;
+    margin: 0 1 0 0;
+}
+
+/* ========== PANEL DE ACCIONES RÁPIDAS ========== */
+.actions-panel {
+    width: 100%;
+    height: auto;
+    background: $panel;
+    border: solid $primary;
+    padding: 1;
+    margin-bottom: 1;
+}
+
+.actions-top-row {
+    width: 100%;
+    height: auto;
+    layout: horizontal;
+    margin-bottom: 1;
+}
+
+/* ========== SECCIÓN CREAR RED ========== */
+.create-network-section {
+    width: 50%;
+    height: auto;
+    padding: 0 1 0 0;
+}
+
+/* ========== SECCIÓN CONECTAR ========== */
+.connect-section {
+    width: 50%;
+    height: auto;
+    padding: 0 0 0 1;
+}
+
+/* Eliminar bordes de contenedores Vertical internos */
+.create-network-section > Vertical,
+.connect-section > Vertical,
+Vertical.create-network-section,
+Vertical.connect-section {
+    border: none;
+    outline: none;
+}
+
+/* ========== SECCIÓN AVANZADA (ANCHO COMPLETO) ========== */
+.advanced-section {
+    width: 100%;
+    height: auto;
+    padding-top: 1;
+    border-top: solid $primary-darken-1;
+}
+
+.advanced-tools {
+    width: 100%;
+    height: auto;
+    layout: horizontal;
+}
+
+.advanced-tools > Button {
+    width: 1fr;
+    margin: 0 1 0 0;
+}
+
+/* ========== ELEMENTOS DE FORMULARIO ========== */
+.config-input {
+    width: 100%;
+    height: 3;
+    padding: 0 1;
+    margin-bottom: 1;
+}
+
+.config-select {
+    width: 100%;
+}
+
+.field-label {
+    width: 100%;
+    color: $text;
+    text-style: bold;
+    margin-top: 1;
+    margin-bottom: 1;
+}
+
+.button-group {
+    width: 100%;
+    height: auto;
+    layout: horizontal;
+    margin-top: 1;
+}
+
+.button-group > Button {
+    width: 1fr;
+    margin: 0 1 0 0;
+}
+
+/* ========== BARRA INFERIOR ========== */
+.bottom-bar {
+    width: 100%;
+    height: auto;
+    align: center middle;
+	margin-bottom: 1;
+}
+
+.bottom-bar > Button {
+    margin: 0 1;
+}
+
+/* ========== TÍTULOS DE SECCIÓN ========== */
+.section-title {
+    width: 100%;
+    text-align: center;
+    color: $accent;
+    text-style: bold;
+    margin-bottom: 1;
+    padding-bottom: 1;
+    border-bottom: solid $primary-darken-1;
+}
+
+/* ========================================
+   Estilos Compartidos para Modales
+   networks.py - Herramientas Avanzadas
+   ======================================== */
+
+/* ========== CONTENEDOR BASE DEL MODAL ========== */
+.modal-container {
+    width: 90%;
+    max-width: 80;
+    height: 90%;
+    min-height: 35;
+    background: $panel;
+    border: heavy $primary;
+    overflow: auto;
+    layout: grid;
+    grid-size: 1;
+    grid-rows: 3 1fr auto;
+}
+
+/* Variante más ancha */
+.modal-container-wide {
+    width: 95%;
+    height: 90%;
+    min-height: 40;
+}
+
+/* Variante más compacta */
+.modal-container-compact {
+    max-width: 75;
+    height: 85%;
+    min-height: 30;
+}
+
+/* ========== TÍTULO DEL MODAL ========== */
+.modal-title {
+    width: 100%;
+    height: 3;
+    background: $primary;
+    color: $text;
+    text-align: center;
+    content-align: center middle;
+    text-style: bold;
+}
+
+/* ========== ÁREA DE CONTENIDO ========== */
+.modal-content {
+    width: 100%;
+    height: 100%;
+    overflow-y: auto;
+    padding: 1 2;
+}
+
+/* Contenido sin padding (para TextArea, etc.) */
+.modal-content-nopad {
+    width: 100%;
+    height: 100%;
+    overflow-y: auto;
+    padding: 0;
+}
+
+/* ========== CAMPOS DE FORMULARIO ========== */
+.modal-field {
+    width: 100%;
+    height: auto;
+    margin-bottom: 1;
+}
+
+.modal-label {
+    width: 100%;
+    height: auto;
+    color: $text;
+    text-style: bold;
+    margin-bottom: 1;
+}
+
+/* ========== INPUTS Y SELECTS ========== */
+/* Forzar altura fija en inputs/selects dentro de modales */
+IPAMConfigModal Input,
+IPAMConfigModal Select,
+DiagnosticModal Input,
+DiagnosticModal Select,
+ExportNetworksModal Input,
+ImportNetworksModal Input {
+    width: 100%;
+    height: 3;
+    min-height: 3;
+    max-height: 3;
+}
+
+/* ========== ÁREA DE BOTONES ========== */
+.modal-buttons {
+    width: 100%;
+    height: 5;
+    min-height: 5;
+    layout: horizontal;
+    align: center middle;
+    padding: 1 2;
+    background: $surface;
+}
+
+.modal-buttons Button {
+    margin: 0 1;
+    min-width: 15;
+    height: 3;
+}
+
+/* ========== ÁREAS DE VISTA PREVIA/OUTPUT ========== */
+.modal-preview {
+    width: 100%;
+    height: 100%;
+    border: solid $primary;
+    background: $surface;
+    padding: 1;
+    overflow-y: auto;
+}
+
+.modal-output {
+    width: 100%;
+    height: 100%;
+    border: solid $primary;
+    background: $surface;
+    padding: 1;
+    overflow-y: auto;
+}
+
+/* ========== GRID DE HERRAMIENTAS (Diagnostic) ========== */
+.modal-tools-grid {
+    width: 100%;
+    height: auto;
+    layout: grid;
+    grid-size: 4;
+    margin: 1 0;
+    grid-gutter: 1;
+}
+
+.modal-tools-grid Button {
+    width: 100%;
+}
+
+.select-diag {
+	margin-bottom: 1;
+}
+
+.imp-label {
+	margin: 1 0;
+}
+
+
+/* ========== VARIANTES ESPECÍFICAS ========== */
+
+/* DiagnosticModal - 4 filas en lugar de 3 */
+DiagnosticModal .modal-container {
+    grid-rows: 3 auto 1fr auto;
+}
+
+/* TopologyModal y DocsModal - más anchos */
+TopologyModal .modal-container,
+DocsModal .modal-container {
+    width: 98%;
+	max-width: 200;
+    min-height: 40;
+}
+
+/* ExportNetworksModal - 4 filas */
+ExportNetworksModal .modal-container {
+    max-width: 75;
+    height: 85%;
+    grid-rows: 3 auto 1fr auto;
+}

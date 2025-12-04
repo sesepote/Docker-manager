@@ -1,0 +1,20 @@
+/* ========================================
+   Estilos para Gestión de Imágenes
+   ======================================== */
+
+/* Los estilos de imágenes usan principalmente los estilos comunes de tablas y botones */
+
+/* ========== ESTILOS ESPECÍFICOS DE IMÁGENES ========== */
+#images-table {
+    width: 100%;
+    height: 1fr;
+    margin-bottom: 1;
+}
+
+/* ========== FOOTER CON BOTÓN CENTRADO ========== */
+.footer-bar {
+    width: 100%;
+    min-height: 3;
+    align: center bottom;
+    margin-bottom: 1;
+}

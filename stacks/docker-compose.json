@@ -1,0 +1,16 @@
+{
+    "name": "Docker-Compose",
+    "description": "Stack importado desde docker-compose.yml",
+    "services": [
+        "immich-server",
+        "immich-machine-learning",
+        "redis",
+        "database"
+    ],
+    "icon": "📦",
+    "ports": [
+        "2283:2283",
+        "256:81"
+    ],
+    "database": false
+}

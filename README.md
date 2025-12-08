@@ -266,12 +266,6 @@ Todas las demás dependencias son parte de la biblioteca estándar de Python.
 
 ---
 
-## 📝 Licencia
-
-Este proyecto está bajo la licencia MIT. Ver archivo `LICENSE` para más detalles.
-
----
-
 ## 🔗 Enlaces Útiles
 
 - [Documentación de Docker](https://docs.docker.com/)
